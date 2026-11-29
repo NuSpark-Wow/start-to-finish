@@ -6,7 +6,7 @@
 // Only the lesson's own words are sent here. No visitor audio ever reaches this server.
 
 const VOICES = {
-  adult: { man: "MlIxnl4hUPbFzWffsZ76",   // Louis - Friendly Instructor
+  adult: { man: "eVbXsk380msCd98VvvmQ",   // Brady
            woman: "c1uwEpPUcC16tq1udqxk" }, // Harper Lawson - Confident, matter-of-fact
   kid:   { man: "nzFihrBIvB34imQBuxub",   // Josh - Teacher for Kids
            woman: "oClOrzqamOXmtcB8iqTj" }  // Emma - Bright Kids Educator
